@@ -4,6 +4,7 @@ const express = require('express');
 const cors = require("cors");
 const helmet = require('helmet');
 const morgan = require('morgan');
+
 const cookieParser = require('cookie-parser');
 
 const authRoutes  = require("./routes/auth.route");
